@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\CSharp\\PMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|d:\\projects\\csharp\\pms\\pms\\pharmacistuc\\uc_p_addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|solutionrelative:pms\\pharmacistuc\\uc_p_addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|D:\\projects\\CSharp\\PMS\\pms\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|solutionrelative:pms\\function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|D:\\projects\\CSharp\\PMS\\pms\\pharmacistuc\\uc_p_addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|solutionrelative:pms\\pharmacistuc\\uc_p_addmedicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|D:\\projects\\CSharp\\PMS\\pms\\pharmacistuc\\uc_p_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|solutionrelative:pms\\pharmacistuc\\uc_p_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|D:\\projects\\CSharp\\PMS\\pms\\pharmacistuc\\uc_p_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF291769-A5B3-4260-B58E-944F0D609032}|PMS\\PMS.csproj|solutionrelative:pms\\pharmacistuc\\uc_p_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "function.cs",
+              "DocumentMoniker": "D:\\projects\\CSharp\\PMS\\PMS\\function.cs",
+              "RelativeDocumentMoniker": "PMS\\function.cs",
+              "ToolTip": "D:\\projects\\CSharp\\PMS\\PMS\\function.cs",
+              "RelativeToolTip": "PMS\\function.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:47:02.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UC_P_AddMedicine.cs",
+              "DocumentMoniker": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "RelativeDocumentMoniker": "PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "ToolTip": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "RelativeToolTip": "PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:45:37.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UC_P_Dashboard.cs",
+              "DocumentMoniker": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "ToolTip": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "RelativeToolTip": "PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:02:18.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UC_P_Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "RelativeDocumentMoniker": "PMS\\PharmacistUC\\UC_P_Dashboard.cs",
+              "ToolTip": "D:\\projects\\c#\\PMS\\PMS\\PharmacistUC\\UC_P_Dashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\c#\\PMS\\PMS\\PharmacistUC\\UC_P_Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T09:02:01.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UC_P_AddMedicine.cs [Design]",
+              "DocumentMoniker": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "RelativeDocumentMoniker": "PMS\\PharmacistUC\\UC_P_AddMedicine.cs",
+              "ToolTip": "D:\\projects\\CSharp\\PMS\\PMS\\PharmacistUC\\UC_P_AddMedicine.cs [Design]",
+              "RelativeToolTip": "PMS\\PharmacistUC\\UC_P_AddMedicine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T08:53:09.107Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
